@@ -1,0 +1,97 @@
+.short{
+     
+    float: left;
+    
+}
+.large{
+    
+    float: left;
+   width: 50%;
+}
+.left{
+    float:left;
+    width :23%
+    
+}
+.right{
+    float:left;
+    width:50%;
+}
+.tg{
+    display :flex;
+}
+
+.DDD{
+    display :flex;
+    align-items: flex-start;
+} 
+
+.left img{
+    width: 400px;
+ }
+
+.right{
+    width: 500px;
+    margin-top: 50px;
+}
+
+.navebar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;    
+}
+
+.menu a{
+    margin-left: 25px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 18px;
+}
+
+.menu a:hover{
+    text-decoration: underline;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1{
+    text-align: center;
+    font-size: 50px;
+    margin-top: 30px;
+}
+
+table{
+    width: 80%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+th{
+    background-color: rgb(0, 36, 1);
+    color: rgb(252, 251, 251);
+}
+
+th, td{
+    border: 2px solid rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+}
+
+body{ 
+    font-family: 'Montserrat', sans-serif;
+}
+
+font-family:Arial, sans-self;
+
+h2{
+    text-align: center;
+    font-size: 50px;
+    margin-top: 30px;
+}
